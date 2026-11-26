@@ -1,0 +1,535 @@
+{
+  "version": 1,
+  "documents_used": 0,
+  "note": "STARTER PLACEHOLDER with hand-set scores. Replace with model_out/trait_bank.json from the training notebook.",
+  "generic": [
+    {
+      "id": "tallest",
+      "any": "the tallest person"
+    },
+    {
+      "id": "shortest",
+      "any": "the shortest person"
+    },
+    {
+      "id": "longest_hair",
+      "any": "the one with the longest hair"
+    },
+    {
+      "id": "shortest_hair",
+      "any": "the one with the shortest hair"
+    },
+    {
+      "id": "smile",
+      "any": "the one with the biggest smile"
+    },
+    {
+      "id": "battery",
+      "any": "the one with the lowest phone battery"
+    },
+    {
+      "id": "unread",
+      "any": "the one with the most unread messages"
+    },
+    {
+      "id": "first",
+      "any": "the one who arrived first"
+    },
+    {
+      "id": "last",
+      "any": "the one who arrived last"
+    },
+    {
+      "id": "bday_near",
+      "any": "the one whose birthday is closest to today"
+    },
+    {
+      "id": "bday_early",
+      "any": "the one whose birthday comes first in the year"
+    },
+    {
+      "id": "short_name",
+      "any": "the one with the shortest first name"
+    },
+    {
+      "id": "long_name",
+      "any": "the one with the longest first name"
+    },
+    {
+      "id": "laugh",
+      "any": "the one who laughed first"
+    },
+    {
+      "id": "hungry",
+      "any": "the one who said 'I'm hungry' first"
+    },
+    {
+      "id": "photos",
+      "any": "the one who took the most photos"
+    }
+  ],
+  "occasions": {
+    "restaurant dinner": [
+      {
+        "id": "glasses",
+        "category": "eyewear",
+        "any": "the one wearing glasses",
+        "female": null,
+        "male": null,
+        "score": 0.55,
+        "source": null
+      },
+      {
+        "id": "jacket",
+        "category": "outer",
+        "any": "the one wearing a jacket",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "necklace",
+        "category": "neck_jewellery",
+        "any": "the one wearing a necklace or pendant",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "watch",
+        "category": "wrist",
+        "any": "the one wearing a watch",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "earrings",
+        "category": "ears",
+        "any": "the one wearing earrings",
+        "female": "the lady wearing earrings",
+        "male": "the guy wearing an earring",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "heels",
+        "category": "footwear",
+        "any": null,
+        "female": "the lady in heels",
+        "male": null,
+        "score": 0.8,
+        "source": null
+      },
+      {
+        "id": "dress",
+        "category": "dress",
+        "any": null,
+        "female": "the lady wearing a dress",
+        "male": null,
+        "score": 0.85,
+        "source": null
+      },
+      {
+        "id": "necktie",
+        "category": "neckwear",
+        "any": "the one wearing a tie",
+        "female": null,
+        "male": "the guy wearing a tie",
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "scarf",
+        "category": "neckwear",
+        "any": "the one wearing a scarf",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      }
+    ],
+    "birthday party": [
+      {
+        "id": "bright",
+        "category": "colour",
+        "any": "the one wearing the brightest colour",
+        "female": null,
+        "male": null,
+        "score": 0.65,
+        "source": null
+      },
+      {
+        "id": "hat",
+        "category": "headwear",
+        "any": "the one wearing a hat or cap",
+        "female": null,
+        "male": null,
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "pattern",
+        "category": "pattern",
+        "any": "the one wearing the most patterned outfit",
+        "female": null,
+        "male": null,
+        "score": 0.55,
+        "source": null
+      },
+      {
+        "id": "earrings",
+        "category": "ears",
+        "any": "the one wearing earrings",
+        "female": "the lady wearing earrings",
+        "male": "the guy wearing an earring",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "sneakers",
+        "category": "footwear",
+        "any": "the one wearing sneakers",
+        "female": null,
+        "male": null,
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "braids",
+        "category": "hairstyle",
+        "any": "the one with braids",
+        "female": "the lady with braids",
+        "male": "the guy with braids",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "nails",
+        "category": "nails",
+        "any": "the one with painted nails",
+        "female": "the lady with painted nails",
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "jeans",
+        "category": "bottoms",
+        "any": "the one wearing denim",
+        "female": null,
+        "male": null,
+        "score": 0.45,
+        "source": null
+      }
+    ],
+    "wedding": [
+      {
+        "id": "suit",
+        "category": "outer",
+        "any": "the one wearing a suit or blazer",
+        "female": null,
+        "male": null,
+        "score": 0.9,
+        "source": null
+      },
+      {
+        "id": "dress",
+        "category": "dress",
+        "any": null,
+        "female": "the lady wearing a dress",
+        "male": null,
+        "score": 0.85,
+        "source": null
+      },
+      {
+        "id": "heels",
+        "category": "footwear",
+        "any": null,
+        "female": "the lady in heels",
+        "male": null,
+        "score": 0.8,
+        "source": null
+      },
+      {
+        "id": "necktie",
+        "category": "neckwear",
+        "any": "the one wearing a tie",
+        "female": null,
+        "male": "the guy wearing a tie",
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "necklace",
+        "category": "neck_jewellery",
+        "any": "the one wearing a necklace or pendant",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "earrings",
+        "category": "ears",
+        "any": "the one wearing earrings",
+        "female": "the lady wearing earrings",
+        "male": "the guy wearing an earring",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "watch",
+        "category": "wrist",
+        "any": "the one wearing a watch",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "pattern",
+        "category": "pattern",
+        "any": "the one wearing the most patterned outfit",
+        "female": null,
+        "male": null,
+        "score": 0.55,
+        "source": null
+      },
+      {
+        "id": "nails",
+        "category": "nails",
+        "any": "the one with painted nails",
+        "female": "the lady with painted nails",
+        "male": null,
+        "score": 0.5,
+        "source": null
+      }
+    ],
+    "beach day": [
+      {
+        "id": "sunglasses",
+        "category": "eyewear",
+        "any": "the one wearing sunglasses",
+        "female": null,
+        "male": null,
+        "score": 0.9,
+        "source": null
+      },
+      {
+        "id": "hat",
+        "category": "headwear",
+        "any": "the one wearing a hat or cap",
+        "female": null,
+        "male": null,
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "sneakers",
+        "category": "footwear",
+        "any": "the one wearing sneakers",
+        "female": null,
+        "male": null,
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "bright",
+        "category": "colour",
+        "any": "the one wearing the brightest colour",
+        "female": null,
+        "male": null,
+        "score": 0.65,
+        "source": null
+      },
+      {
+        "id": "backpack",
+        "category": "bag",
+        "any": "the one carrying a backpack",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      },
+      {
+        "id": "braids",
+        "category": "hairstyle",
+        "any": "the one with braids",
+        "female": "the lady with braids",
+        "male": "the guy with braids",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "scarf",
+        "category": "neckwear",
+        "any": "the one wearing a scarf",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      }
+    ],
+    "football match viewing": [
+      {
+        "id": "sportswear",
+        "category": "sporty",
+        "any": "the one wearing a jersey or sportswear",
+        "female": null,
+        "male": null,
+        "score": 1.0,
+        "source": null
+      },
+      {
+        "id": "hat",
+        "category": "headwear",
+        "any": "the one wearing a hat or cap",
+        "female": null,
+        "male": null,
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "sneakers",
+        "category": "footwear",
+        "any": "the one wearing sneakers",
+        "female": null,
+        "male": null,
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "jacket",
+        "category": "outer",
+        "any": "the one wearing a jacket",
+        "female": null,
+        "male": null,
+        "score": 0.5,
+        "source": null
+      },
+      {
+        "id": "scarf",
+        "category": "neckwear",
+        "any": "the one wearing a scarf",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      },
+      {
+        "id": "backpack",
+        "category": "bag",
+        "any": "the one carrying a backpack",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      },
+      {
+        "id": "jeans",
+        "category": "bottoms",
+        "any": "the one wearing denim",
+        "female": null,
+        "male": null,
+        "score": 0.45,
+        "source": null
+      },
+      {
+        "id": "beard",
+        "category": "facial_hair",
+        "any": null,
+        "female": null,
+        "male": "the guy with a beard or moustache",
+        "score": 0.5,
+        "source": null
+      }
+    ],
+    "concert night": [
+      {
+        "id": "sneakers",
+        "category": "footwear",
+        "any": "the one wearing sneakers",
+        "female": null,
+        "male": null,
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "jeans",
+        "category": "bottoms",
+        "any": "the one wearing denim",
+        "female": null,
+        "male": null,
+        "score": 0.45,
+        "source": null
+      },
+      {
+        "id": "bright",
+        "category": "colour",
+        "any": "the one wearing the brightest colour",
+        "female": null,
+        "male": null,
+        "score": 0.65,
+        "source": null
+      },
+      {
+        "id": "braids",
+        "category": "hairstyle",
+        "any": "the one with braids",
+        "female": "the lady with braids",
+        "male": "the guy with braids",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "backpack",
+        "category": "bag",
+        "any": "the one carrying a backpack",
+        "female": null,
+        "male": null,
+        "score": 0.4,
+        "source": null
+      },
+      {
+        "id": "hat",
+        "category": "headwear",
+        "any": "the one wearing a hat or cap",
+        "female": null,
+        "male": null,
+        "score": 0.7,
+        "source": null
+      },
+      {
+        "id": "pattern",
+        "category": "pattern",
+        "any": "the one wearing the most patterned outfit",
+        "female": null,
+        "male": null,
+        "score": 0.55,
+        "source": null
+      },
+      {
+        "id": "earrings",
+        "category": "ears",
+        "any": "the one wearing earrings",
+        "female": "the lady wearing earrings",
+        "male": "the guy wearing an earring",
+        "score": 0.6,
+        "source": null
+      },
+      {
+        "id": "beard",
+        "category": "facial_hair",
+        "any": null,
+        "female": null,
+        "male": "the guy with a beard or moustache",
+        "score": 0.5,
+        "source": null
+      }
+    ]
+  }
+}
